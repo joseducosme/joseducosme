@@ -1,8 +1,11 @@
-### Hi, I'm José Cosme
+# José Cosme
 
-Software engineer at **FC Porto**, responsible for the club's single sign-on
-platform (OpenID Connect / OAuth 2.0) and Member Portal.
+Backend software engineer in Portugal, working in .NET with a focus on identity and access.
 
-**Background:** led ContiForm at Continental — a .NET/React platform that digitised 50,000+ annual industrial forms, in production since December 2025. Four peer-reviewed publications on industrial digitisation.
+- **FC Porto, 2026:** took over the club's existing single sign-on platform (OpenID Connect / OAuth 2.0) and its Member Portal, integrated new client applications, and designed a modernisation and re-architecture project for the SSO.
+- **Continental Advanced Antenna, 2024–2025:** led ContiForm, a .NET and React platform built to replace paper checklists on the factory floor. It went live in December 2025 and was also my M.Sc. thesis.
+- **Research:** first author of four peer-reviewed papers on industrial digitisation ([list](https://joseducosme.com/publications/)).
 
-📎 [LinkedIn](https://www.linkedin.com/in/joseducosme) · 📧 joseducosme99@gmail.com
+**Works with:** C#, .NET, Entity Framework, SQL Server, MongoDB, Docker, GitHub Actions, xUnit, Serilog, Grafana
+
+[LinkedIn](https://linkedin.com/in/joseducosme) · [Website](https://joseducosme.com) · [Email](mailto:joseducosme99@gmail.com)
